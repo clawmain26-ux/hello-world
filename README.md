@@ -1,12 +1,9 @@
 # Hello World
 
-A simple, clean Hello World web page.
+A simple Hello World web project.
 
-## Files
+Built by Emmanuel, powered by Clark.
 
-- `index.html` — main HTML page
-- `style.css` — styling with a gradient background and card layout
+## Run it
 
-## Usage
-
-Open `index.html` in any browser.
+Just open `index.html` in your browser.
